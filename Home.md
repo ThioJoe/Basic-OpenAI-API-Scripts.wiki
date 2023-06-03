@@ -4,4 +4,4 @@ Welcome to the Basic-GPT-API wiki!
 
 Example of it running:
 
-<img width="637" alt="image" src="https://github.com/ThioJoe/Basic-GPT-API/assets/12518330/fee1b224-f6df-481f-9e30-7435011013d9">
+<img width="817" alt="image" src="https://github.com/ThioJoe/Basic-GPT-API/assets/12518330/a2d5ba52-6377-4dc2-b0bb-60a73681c992">
