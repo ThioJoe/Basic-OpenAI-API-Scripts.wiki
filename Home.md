@@ -1,6 +1,7 @@
 Welcome to the Basic-OpenAI-API-Scripts wiki!
 
- - These scripts are just meant to be an very basic and easy way to get started with various OpenAI API tools as fast as possible.
+ - These scripts are just meant to be a basic and easy way to get started with various OpenAI API tools as fast as possible
+ - They aren't meant to be very feature-rich
 
 Example of chat.py running:
 
